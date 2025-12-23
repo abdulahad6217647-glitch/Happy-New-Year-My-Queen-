@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Love 🤍</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#0b0f1a;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+}
+
+#text{
+  max-width:90%;
+  font-size:18px;
+  line-height:1.9;
+  font-variant:small-caps;
+  opacity:0;
+  transition:opacity 1.5s ease;
+}
+</style>
+</head>
+
+<body>
+
+<div id="text"></div>
+
+<script>
+const lines = [
+"Assalamualaikum, my love 🤍",
+"I hope you are doing well",
+"This page is not just words… it is my feeling",
+"You are that part of my life",
+"Where there is peace and also love",
+"Sometimes situations become difficult",
+"But my belief never becomes weak",
+"I never leave your side for no reason",
+"Because you are not my habit… you are my need",
+"I think about you every day",
+"Your name lives in every prayer of mine",
+"If you ever feel tired",
+"Just remember one thing",
+"I am right here… always",
+"This love is not dependent on time",
+"It is a bond tied by the heart",
+"And I want to fulfill it with all my heart",
+"Only with you 🤍"
+];
+
+let i = 0;
+const box = document.getElementById("text");
+
+function show(){
+  box.style.opacity = 0;
+
+  setTimeout(()=>{
+    box.innerText = lines[i];
+    box.style.opacity = 1;
+    i++;
+    if(i >= lines.length) i = lines.length - 1;
+  },1000);
+}
+
+show();
+setInterval(show,7000);
+</script>
+
+</body>
+</html>
